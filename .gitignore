@@ -1,0 +1,8 @@
+sandboxenv/
+logs/
+logs_vm/
+__pycache__/
+*.pyc
+*.pcap
+*.db-journal
+secrets/

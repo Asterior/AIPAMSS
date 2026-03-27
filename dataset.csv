@@ -1,0 +1,5 @@
+syscall_count,unique_syscalls,write_ops,read_ops,open_ops,entropy,file_creations,file_modifications,net_packets,label
+183,28,0,8,13,4.06,0,372,0,malware
+150,22,1,5,10,3.8,0,20,0,benign
+210,30,2,10,15,4.2,3,400,5,malware
+120,18,0,4,8,3.5,0,10,0,benign
